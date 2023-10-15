@@ -5,7 +5,11 @@
 * [Notes](https://github.com/Twig-the-code/nakittaja/wiki/Muistiinpanot)
 
 **Getting Started**
-* [Project Doc]()
-* [Tech Doc]()
-* [Design Doc]()
+* [Doc]()
+* [Doc]()
+* [Doc]()
 
+**Guides**
+* [Jotain]()
+* [Jotain]()
+* [Jotain]()
