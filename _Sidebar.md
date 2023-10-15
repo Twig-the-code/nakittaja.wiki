@@ -1,21 +1,21 @@
-#### Wiki
+### Wiki
 * [[Home]]
 
 ***
 
-#### Meetings
+### Meetings
 * [[2023 Muistiinpanot|2023 Meeting Notes]]
 
 ***
 
-#### Getting Started
+### Getting Started
 * [Project Plan](https://github.com/Twig-the-code/nakittaja/wiki/Project-Plan)
 * [Design Doc](https://github.com/Twig-the-code/nakittaja/wiki/Design-Documentation)
 * [Tech Doc](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation)
 
 ***
 
-#### Guides
+### Guides
 * [Github Wiki](https://github.com/Twig-the-code/nakittaja/wiki/GitHub-Wiki)
 * [React Native App Checklist]()
 * [Jotain]()
