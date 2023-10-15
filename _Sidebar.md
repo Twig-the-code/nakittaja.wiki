@@ -10,6 +10,6 @@
 * [Doc]()
 
 **Guides**
-* [Jotain]()
-* [Jotain]()
+* [Github Wiki](https://github.com/Twig-the-code/nakittaja/wiki/GitHub-Wiki)
+* [Checklist]()
 * [Jotain]()
