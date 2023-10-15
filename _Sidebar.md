@@ -2,7 +2,7 @@
 * [Home](https://github.com/Twig-the-code/nakittaja/wiki)
 
 **Meetings**
-* [Muistiinpanot](https://github.com/Twig-the-code/nakittaja/wiki/Muistiinpanot)
+* [2023 Muistiinpanot](https://github.com/Twig-the-code/nakittaja/wiki/2023-Meeting-Notes)
 
 **Getting Started**
 * [Doc]()
