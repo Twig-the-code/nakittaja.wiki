@@ -3,7 +3,7 @@
 
 ***
 
-### Meetings
+### Meeting Notes
 * [[2023 Muistiinpanot|2023 Meeting Notes]]
 
 ***
