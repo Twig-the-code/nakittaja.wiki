@@ -10,6 +10,7 @@
 * Scribe on hyvä työkalu step-by-step ohjeiden tekemiseen https://scribehow.com/
 * Sovittiin projektille live tapaaminen joulukuulle. Tarkemmat tiedot alempana.
 * Jaettiin töitä läsnäolleiden kesken tulevalle syksylle ajatuksena käydä sitten niitä läpi joko viikottaisissa tapaamisissa tai sitten perusteellisemmin joulukuun live tapaamisessa
+* Jatkossa miitin alussa sovitaan kirjuri muistiinpanoille
 * Projektissa riittää monentasoista hommaa oman kiinnostuksen mukaan, vaikka mukaan liittyisi myöhemminkin!
 
 ## Githubin suosittelemia yhteisprojektissa huomioitavia asioita
