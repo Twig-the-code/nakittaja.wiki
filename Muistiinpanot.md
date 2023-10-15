@@ -1,5 +1,5 @@
 # Nakittaja-projektin muistiinpanot
-* Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaprojekti-kanavalla
+Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaprojekti-kanavalla
 
 ## 2023-10-01
 
