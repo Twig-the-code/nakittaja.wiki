@@ -1,4 +1,4 @@
-# 2023/10/15 Muistiinpanot 
+# 2023-10-15 Muistiinpanot 
 * Henna esitteli yhteisprojekteissa huomitoitavia asioita ja todettiin että näistä asioista ei juurikaan puhuta kursseilla tai kouluissa, vaikka ovat tärkeitä asioita tietää ja ymmärtää
 * Keskusteltiin uudesta Learning Git -kirjasta
 * Käytiin läpi viime kerran GitHub testailut: Projektirepon sisäinen dokumentointi vs. Wikin käyttö ja Pull Requestin (PR) kokeilu
