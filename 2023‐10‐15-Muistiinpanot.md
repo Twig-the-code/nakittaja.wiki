@@ -45,6 +45,7 @@
 ## Design dokumentaatio
 * Design dokumentaatio ei ole kovin yleistä open-source projekteissa monestakin syystä: https://www.quora.com/Why-dont-open-source-projects-care-about-the-UI
 * Design Docs: https://drive.google.com/drive/folders/1sZX_Yuo0swVT3xr5K-2R-6mG_h5ddDDC
+* Leiskat: https://www.figma.com/
 
 # 17.12.2023 PROJEKTIN LIVE TAPAAMINEN
 * Aika: 17.12.2023 klo 10-17 (lounastauko klo 13-14)
