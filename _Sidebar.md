@@ -1,8 +1,8 @@
 **Wiki**
-* [Home](https://github.com/Twig-the-code/nakittaja/wiki)
+* [[Home]]
 
 **Meetings**
-* [2023 Muistiinpanot](https://github.com/Twig-the-code/nakittaja/wiki/2023-Meeting-Notes)
+* [[2023 Muistiinpanot|2023 Meeting Notes]]
 
 **Getting Started**
 * [Project Plan](https://github.com/Twig-the-code/nakittaja/wiki/Project-Plan)
