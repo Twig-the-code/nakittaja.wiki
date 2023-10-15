@@ -15,7 +15,7 @@
 
 ***
 
-### Guides
+### Learning Guides
 * [Github Wiki](https://github.com/Twig-the-code/nakittaja/wiki/GitHub-Wiki)
 * [React Native App Checklist]()
 * [Jotain]()
