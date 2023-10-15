@@ -1,9 +1,20 @@
+Cross-platform app development
+* ReactNative
+* Flutter
+* NativeScript
 
-#### React-native base framework: React Native CLI
-* Easy to add android and ios native code.
-* For large scale applications.
-* Not easy to distribute and install the app.
-* You need a mac for iOS development.
+#### Tips
+* Define your scope and features.
+* UI Guidelines: the default design, material design, bootstrap design or some other custom designs
+* Find out what third-party libraries will be wanted
+* Write React Native Components for your application
+* Do not forget to use tests
+* Build your application occasionally
+
+
+#### React-native base framework
+* **React Native CLI**
+* **Expo CLI** is good for prototyping, MVP, and PoC solutions or for cases where you have a team of web developers unfamiliar with mobile development
 
 #### Static typing: Typescript
 * The static type checking helps with early error detection, increases the code readability
@@ -28,3 +39,20 @@
 #### Navigation: React-navigation
 * If you have more than a couple of screens then you need to define routing and navigation which is scalable and easy to maintain.
 
+#### Forms: React hook form
+* Makes writing forms nicer
+
+#### Config loader: React-native-config
+* When we are working on a large and complex app, we want our app to be portable across environments, scalable, enabled for continuous deployment, hence we need a nice framework to set up our configs.
+
+#### Dynamic app update
+* The way React native is architected, it enables us to fix the bug, or send an update directly to the user, i.e. without going through the lifecycle of packing, releasing to the app store and user updating the app.
+* Tarviiko tähän jonkun?
+
+#### Analytics
+
+#### Crashlytics
+
+#### Beta App distribution platforms
+
+#### Automated pipelines: GitHub Actions
