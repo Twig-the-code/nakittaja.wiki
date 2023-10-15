@@ -45,7 +45,7 @@
 * Design dokumentaatio ei ole kovin yleistä open-source projekteissa monestakin syystä: https://www.quora.com/Why-dont-open-source-projects-care-about-the-UI
 * Design Docs: https://drive.google.com/drive/folders/1sZX_Yuo0swVT3xr5K-2R-6mG_h5ddDDC
 
-# PROJEKTIN LIVE TAPAAMINEN
+# 17.12.2023 PROJEKTIN LIVE TAPAAMINEN
 * Aika: 17.12.2023 klo 10-17 (lounastauko klo 13-14)
 * Paikka: Helsingin keskustakirjasto Oodi, Ryhmätyötila 8
 * Sovittiin live tapaamisesta jotta saadaan edistettyä projektia vähän enemmän kerralla
