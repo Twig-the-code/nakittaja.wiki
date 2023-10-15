@@ -51,13 +51,13 @@
 * Sovittiin live tapaamisesta jotta saadaan edistettyä projektia vähän enemmän kerralla
 * Käydään läpi selvittelyjen tulokset ja tehdään päätöksiä mitä ja miten projektia tullaan edistämään
 
-# SYKSYN TODO
+# Next Steps
 * Roosa & Laura: Tutkii millainen olisi hyvä README
 * Laura: Pohjustaa Figman projektin käyttöön ja tuo vanhat leiskat sinne pohjaksi
 * Henna: Luo teknisen dokumentaation pohjan jotta voidaan jakaa selvittelyjä paremmin
 * Henna: Selvittää eri kehittämistyylien aka git workflowien erot
 * Noora, Henna & Katja: Tutkii millaisia teknologia vaihtoehtoja (stackejä) olisi tarjolla React Native projektille
 
-# MUUT ASIAT
+# Muut asiat
 * Twig the Coden vuosikokous ma 30.10.klo 18:00
 * Harkinnassa rakentaa hieman laajempi Git-kurssi ensi vuonna
