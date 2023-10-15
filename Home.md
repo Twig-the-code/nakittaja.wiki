@@ -1,7 +1,7 @@
-# Welcome to the nakittaja wiki!
+# Welcome to the Nakittaja Wiki!
 
-Tämä rivi on commitoitu wikiin lokaalista reposta :) -Henna
+## Mikä on Nakittaja?
 
-[Linkki testisivulle](./test_page.md)
+## Mitä varten Nakittaja on?
 
-![Kuvateksti](./images/main_and_master_brances.png)
+## Mitä ongelmaa Nakittaja ratkaisee?
