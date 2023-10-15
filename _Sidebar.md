@@ -6,7 +6,7 @@
 
 **Getting Started**
 * [Project Doc]()
-* [Design Doc]()
+* [Design Doc](https://github.com/Twig-the-code/nakittaja/wiki/Design-Documentation)
 * [Tech Doc](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation)
 
 **Guides**
