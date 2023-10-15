@@ -5,9 +5,9 @@
 * [2023 Muistiinpanot](https://github.com/Twig-the-code/nakittaja/wiki/2023-Meeting-Notes)
 
 **Getting Started**
-* [Doc]()
-* [Doc]()
-* [Doc]()
+* [Project Doc]()
+* [Design Doc]()
+* [Tech Doc](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation)
 
 **Guides**
 * [Github Wiki](https://github.com/Twig-the-code/nakittaja/wiki/GitHub-Wiki)
