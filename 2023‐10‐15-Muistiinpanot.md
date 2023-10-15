@@ -7,9 +7,10 @@
 * VSCoden Markdown lisäosat joita kannattaa käyttää: Markdown All in One ja Markdown Preview Enhanced
 * Päätettiin ottaa Figma käyttöön, mutta keskusteltiin myös muista vaihtoehdoista kuten Adobe XD ja Canva.
 * Canvan kanssa kannattaa olla tarkkana kuvien lisenssiehdoista, koska jotkut käyttäjistä ovat saaneet laskua perästä
+* Scribe on hyvä työkalu step-by-step ohjeiden tekemiseen https://scribehow.com/
 * Sovittiin projektille live tapaaminen joulukuulle. Tarkemmat tiedot alempana.
 * Jaettiin töitä läsnäolleiden kesken tulevalle syksylle ajatuksena käydä sitten niitä läpi joko viikottaisissa tapaamisissa tai sitten perusteellisemmin joulukuun live tapaamisessa
-* Projektissa riittää monentasoista hommaa vaikka mukaan liittyisi myöhemminkin
+* Projektissa riittää monentasoista hommaa oman kiinnostuksen mukaan, vaikka mukaan liittyisi myöhemminkin!
 
 ## Githubin suosittelemia yhteisprojektissa huomioitavia asioita
 * GitHub Community Standards Checklist: https://github.com/Twig-the-code/nakittaja/community
@@ -20,13 +21,29 @@
 * Security Policy: https://docs.github.com/en/code-security/getting-started/adding-a-security-policy-to-your-repository
 * Issue & PR Templates: https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/about-issue-and-pull-request-templates
 * Wiki: https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis
+* GitHubin oma contribution guide: https://docs.github.com/en/contributing
 
 ## Muita yhteisprojektissa huomioitavia asioita
 * Development styles / Git Workflows / Environment branching: https://www.toptal.com/software/trunk-based-development-git-flow
 * GitHub Actions (mm. testien ajot osana pipelineä, release buildaus, automaattinen deployment): https://docs.github.com/en/actions
 * Semanttinen versioinumerointi: https://semver.org/
 * Change Log: https://github.com/adr/madr/blob/develop/CHANGELOG.md
-* Open-Source: 
+* Keep a Change Log: https://keepachangelog.com/en/1.0.0/
+* Naming Conventions: https://github.com/ktaranov/naming-convention
+* Folder structure conventions: https://github.com/kriasoft/Folder-Structure-Conventions
+* API naming conventions: https://github.com/RootSoft/API-Naming-Convention
+* Branch naming check: https://github.com/nomoapp/branch-naming-check
+* Labeling GitHub issues: https://github.com/MunGell/awesome-for-beginners
+* Technical Agile Practices (TDD, Parikoodaus, Automaattiset testit,...): https://www.nan-labs.com/expert-guides/agile-technical-practices-guide/
+* Agile Technical Practices Distilled: https://leanpub.com/agiletechnicalpracticesdistilled
+
+## Open-Source
+* Open-Source ohjeistus: https://opensource.guide/starting-a-project/
+* Open-Source Project Template: https://github.com/cfpb/open-source-project-template
+
+## Design dokumentaatio
+* Design dokumentaatio ei ole kovin yleistä open-source projekteissa monestakin syystä: https://www.quora.com/Why-dont-open-source-projects-care-about-the-UI
+* Design Docs: https://drive.google.com/drive/folders/1sZX_Yuo0swVT3xr5K-2R-6mG_h5ddDDC
 
 # PROJEKTIN LIVE TAPAAMINEN
 * Aika: 17.12.2023 klo 10-17 (lounastauko klo 13-14)
