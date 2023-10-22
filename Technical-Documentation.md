@@ -7,6 +7,12 @@ Document: https://reactnative.dev/docs/environment-setup
 
 #### Expo CLI
 * dfgdg
-#### React Native CLI
-* rgdg
+
+### Sovelluksen arkkitehtuuri
+
+### Tietokanta arkkitehtuuri
+
+### ??
+
+
 
