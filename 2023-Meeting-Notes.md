@@ -72,3 +72,8 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 ### Muut asiat
 * Twig the Coden vuosikokous ma 30.10.klo 18:00
 * Harkinnassa rakentaa hieman laajempi Git-kurssi ensi vuonna
+
+## 2023-11-12
+
+* Katja esitteli yhdestä omasta React-projektistaan siinä käyttämäänsä kansiorakennetta
+* Keskusteltiin haavoittuvuuksista ja niiden korjaamisesta
