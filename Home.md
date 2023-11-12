@@ -33,6 +33,13 @@ npm --version
 
 Jos jokin näistä ei ole asennettu, asenna ne ennen jatkamista.
 
+### Repositorion kloonaminen
+
+Repositorion kloonamisen GitHub -dokumentaatio [linkki](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
+
+### Riippuvuuksien asentaminen
+
+Sen jälkeen, kun olet kloonannut repositorion omaan ympäristöön, navigoi juuri luotusi kansioon ja aja komento 'npm i'.
 
 
 
