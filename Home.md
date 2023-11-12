@@ -39,7 +39,7 @@ Repositorion kloonamisen GitHub -dokumentaatio [linkki](https://docs.github.com/
 
 ### Riippuvuuksien asentaminen
 
-Sen jälkeen, kun olet kloonannut repositorion omaan ympäristöön, navigoi juuri luotusi kansioon ja aja komento 'npm i'.
+Sen jälkeen, kun olet kloonannut repositorion omaan ympäristöön, navigoi juuri luotusi kansioon ja aja komento ´npm i´.
 
 
 
