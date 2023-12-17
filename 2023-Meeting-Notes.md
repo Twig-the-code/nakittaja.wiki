@@ -83,3 +83,4 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 * typescriptin asennus react native appiin
 * branchin luominen
 * npm vs. npx
+* PR description ohje: Missä filussa, mitä teit ja miksi
