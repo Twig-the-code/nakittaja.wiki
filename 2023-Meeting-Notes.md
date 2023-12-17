@@ -85,3 +85,4 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 * npm vs. npx
 * Committien vs. Pull Requestin (PR) tekeminen
 * PR description ohje: Missä filussa, mitä teit ja miksi
+* PR:n katselmointi: file change katselmointi VS. lokaalin branchin ottaminen itselle ja tarkastus lokaalisti että tomii
