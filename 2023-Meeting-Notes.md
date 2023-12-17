@@ -77,3 +77,9 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 
 * Katja esitteli yhdestä omasta React-projektistaan siinä käyttämäänsä kansiorakennetta
 * Keskusteltiin haavoittuvuuksista ja niiden korjaamisesta
+
+## 2023-12-17 LIVE DAY
+
+* typescriptin asennus react native appiin
+* branchin luominen
+* npm vs. npx
