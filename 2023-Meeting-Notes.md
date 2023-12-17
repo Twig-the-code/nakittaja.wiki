@@ -90,3 +90,5 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 * git rebase: VÄLTÄ TÄN KÄYTTÄMISTÄ KUN KYSEESSÄ YHTEISTYÖPROJEKTI
 * All: yksi viiva (-a) vs. kaksi viivaa (--all)
 * ESLint vs. Prettier vs. Ctrl+Shift+F vs. naming policy
+* git branch naming policy: "Add/Fix/Remove/Update/... jotain"
+* delete local git branch
