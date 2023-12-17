@@ -92,3 +92,4 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 * ESLint vs. Prettier vs. Ctrl+Shift+F vs. naming policy
 * git branch naming policy: "Add/Fix/Remove/Update/... jotain"
 * delete local git branch
+* package: dev dependencies vs. prod dependencies
