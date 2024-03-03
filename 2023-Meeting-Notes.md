@@ -15,7 +15,7 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 * Wiki käyttäytyy välillä vähän omituisesti, joten ei kannata pelästyä
 * VSCoden Markdown lisäosat joita kannattaa käyttää: Markdown All in One ja Markdown Preview Enhanced
 * Päätettiin ottaa Figma käyttöön, mutta keskusteltiin myös muista vaihtoehdoista kuten Adobe XD ja Canva.
-* Canvan kanssa kannattaa olla tarkkana kuvien lisenssiehdoista, koska jotkut käyttäjistä ovat saaneet laskua perästä
+* Canvan kanssa kannattaa olla tarkkana kuvien lisenssiehdoista, koska jotkut käyttäjistä ovat saaneet laskua perästä EDIT: Kuvien käyttämisen ongelma liittyy siihen, käytetäänkö niitä sellaisenaan vai tehdäänkö niiden pohjalta uusi teos. Eli jos yhdistelee kuvia muihin elementteihin, ongelmaa ei ole.
 * Scribe on hyvä työkalu step-by-step ohjeiden tekemiseen https://scribehow.com/
 * Sovittiin projektille live tapaaminen joulukuulle. Tarkemmat tiedot alempana.
 * Jaettiin töitä läsnäolleiden kesken tulevalle syksylle ajatuksena käydä sitten niitä läpi joko viikottaisissa tapaamisissa tai sitten perusteellisemmin joulukuun live tapaamisessa
