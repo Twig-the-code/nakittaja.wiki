@@ -7,6 +7,7 @@
 * [Project Plan](https://github.com/Twig-the-code/nakittaja/wiki/Project-Plan)
 * [Design Doc](https://github.com/Twig-the-code/nakittaja/wiki/Design-Documentation)
 * [Tech Doc](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation)
+* [Test Doc](https://github.com/Twig-the-code/nakittaja/wiki/Testing-Documentation)
 
 ***
 
