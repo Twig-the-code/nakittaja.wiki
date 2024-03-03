@@ -21,7 +21,7 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 
 **Tehtiin Balsamiq:ssa wireframe, eli ns. rautalankamalli:**
 
-<img width="1138" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/9fb35e68-b2b7-4cf5-bdd7-4cf38df256bb">
+<img width="1136" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/c0335049-f565-4a0f-8d9e-7e18101dd2ab">
 
 ### TO DO:
 - Piirretään Wireframe valmiiksi / Laura
