@@ -23,7 +23,7 @@ Viikkopalaverit sunnuntaisin klo 10:00 Twig the Code:n Slackissä #nakittajaproj
 
 <img width="1138" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/9fb35e68-b2b7-4cf5-bdd7-4cf38df256bb">
 
-###TO DO:
+### TO DO:
 - Piirretään Wireframe valmiiksi / Laura
 - Suunnitellaan arkkitehtuurimalli / Henna
 - Selvitetään, miten sovellusta kannattaa testata / Katri
