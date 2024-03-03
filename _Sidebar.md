@@ -12,6 +12,7 @@
 
 ### Meeting Notes
 * [[2023 Muistiinpanot|2023 Meeting Notes]]
+* [[2024 Muistiinpanot|2024 Meeting Notes]]
 
 ***
 
