@@ -1,54 +1,49 @@
 # Welcome to the Nakittaja Wiki!
 
 1. [Mikä on Nakittaja?]()
-2. [Mitä varten Nakittaja on?]()
-3. [Mitä ongelmaa Nakittaja ratkaisee?]()
-4. [Käytettävät työkalut?]()
-5. [Nakittajarojektin kloonaaminen ja asentaminen]()
+2. [Mitä ongelmaa Nakittaja ratkaisee?]()
+3. [Käytettävät työkalut?]()
+4. [Nakittajarojektin kloonaaminen ja asentaminen]()
 
 ## Mikä on Nakittaja?
 
-Nakittaja on mobiilisovellus, jolla voi jaetaan kotitöitä.
+Nakittaja on mobiilisovellus, jolla jaetaan kotitöitä.
 
 Nakittaja on kehittäjilleen myös oppimisprojekti, jonka aikana opitaan käyttämään uusimpia mobiilikehityksessä käytettäviä teknologioita.
 
 Nakittajaa kehittää Twig The Code ry:n aktiivit, jotka ovat mukana #nakittajaprojekti:ssa.
 
-## Mitä varten Nakittaja on?
-
-Nakittajalla jaetaan kotitöitä eri perheenjäsenten kesken.
-
 ## Mitä ongelmaa Nakittaja ratkaisee?
 
-Nakittajan avulla kotitalouden työt on helpompi jakaa, hallinnoida, muistaa ja nähdä tekemättömät työt.
+Nakittajan avulla kotitalouden töitä on helpompi jakaa, hallinnoida, muistaa ja nähdä tekemättömät työt.
 
 ## Käytettävät työkalut
 
 **Projektin aikana käytetään:**
 
-Git (Version control tool)
-Github Project (Project control)
-React Native (UI software framework)
-Expo Go (Sandbox for React Native apps)
-Tietokanta (ei vielä päätetty)
+- Git (Version control tool)
+- Github Project (Project control)
+- React Native (UI software framework)
+- Expo Go (Sandbox for React Native apps)
+- Tietokanta (ei vielä päätetty)
 
 **IDE + components**
-VS Code (Code editor)
-node.js (JavaScript runtime environment)
-npm (Website, CLI, registry)
+- VS Code (Code editor)
+- node.js (JavaScript runtime environment)
+- npm (Website, CLI, registry)
 
 **Programming languages**
-JavaScript (Programming language)
-TypeScript (Programming language)
+- JavaScript (Programming language)
+- TypeScript (Programming language)
 
 **Design & Architecture**
-Miro (work planning)
-Balsamiq (wireframe)
-C4 model (visualising software architecture)
-Figma (Design tool)
+- Miro (work planning)
+- Balsamiq (wireframe)
+- C4 model (visualising software architecture)
+- Figma (Design tool)
 
 **Viestintä ja palaverit**
-Slack #nakittajaprojekti
+- Slack #nakittajaprojekti
 
 ## Nakittajarojektin kloonaaminen ja asentaminen - EI VIELÄ VALMISTA KOODIA
 
