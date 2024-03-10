@@ -17,6 +17,16 @@ Nakittajaa kehittää Twig The Code ry:n aktiivit, jotka ovat mukana #nakittajap
 
 Nakittajan avulla kotitalouden töitä on helpompi jakaa, hallinnoida, muistaa ja nähdä tekemättömät työt.
 
+## Projektin tilanne 10.3.2024
+
+```mermaid
+graph LR
+A[Ideointi] --> B[Suunnittelu]
+B --Olemme tässä vaiheessa--> C[Määrittely]
+C --> D[Toteutus]
+D --> E[Valmis!]
+```
+
 ## Käytettävät työkalut
 
 **Projektin aikana käytetään:**
