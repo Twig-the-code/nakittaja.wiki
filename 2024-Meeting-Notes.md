@@ -47,4 +47,6 @@ Tutkittiin React Native apin testausta ja testauksen mahdollisuuksia:
 
 Päätettiin kuitenkin käyttää JavaScriptiä ensimmäisen version tekoon, sillä se on helpompi aloittelijoille. Sen jälkeen voidaan tehdä toinen versio TypeScriptillä.
 
+Aloitettiin teknisen dokumentin kasaus.
+
 Huhtikuun lähipäivä Helsingissä 20.4.
