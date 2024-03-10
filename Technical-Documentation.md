@@ -3,15 +3,16 @@
 - [Projektiin osallistuminen](#guide)
 - [Teknologiat](#tech)
 - [Kloonaus ja asennus](#clone)
-- [Center](#install)
-- [Color](#color)
+- [Riippuvuuksien asennus](#install)
+- [Sovelluksen käynnistäminen](#start)
 
 
-## Nakittaja-projektiin osallistuminen {#guide}
+
+# <a href="#guide">Nakittaja-projektiin osallistuminen</a>
 
 Tässä dokumentaatiossa käydään läpi, kuinka voit kloonata Nakittajaprojektin GitHub-repositoriosta ja asentaa tarvittavat riippuvuudet projektiin pääsemiseksi käyntiin omalla koneellasi.
 
-### Käytetävät teknologiat ja niiden asennus {#tech}
+### <a href="#tech">Käytetävät teknologiat ja niiden asennus</a>
 
 Ennen kuin aloitat, varmista, että sinulla on seuraavat asennettuna:
 
@@ -35,7 +36,7 @@ Suositellut versiot yhteensopivuuden takaamiseksi:
 - Node 21.7.1
 - Npm 10.5.0
 
-### Projektin kloonaminen {#clone}
+### <a href="#clone">Projektin kloonaminen</a>
 
 - Suosittelemme käyttämään keskitettyä Github kansiota, jonne haet aina kaikki repot jotta kansiot pysyvät siistissä järjestyksessä koneellasi.
 - Mene ensin kansioon, johon haluat repon kloonattavan.
@@ -48,7 +49,7 @@ $ cd nakittaja
 
 [Repositorion kloonamisen GitHub -dokumentaatio](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
-### Riippuvuuksien asentaminen  {#install}
+### <a href="#install">Riippuvuuksien asentaminen</a>
 
 - Sen jälkeen, kun olet kloonannut repositorion omaan ympäristöön asenna projektin riippuvuudet.
 - Varmista, että olet /nakittaja kansiossa
@@ -58,7 +59,7 @@ $ cd nakittaja
 $ npm i
 ```
 
-### Käynnistäminen {#custom-id}
+### <a href="#start">Sovelluksen käynnistäminen</a>
 
 Voit nyt käynnistää sovelluksen komennolla `npm start`
 
