@@ -7,7 +7,7 @@
 - [Color](#color)
 
 
-## Nakittaja-projektiin osallistuminen (#guide)
+## Nakittaja-projektiin osallistuminen {#guide}
 
 Tässä dokumentaatiossa käydään läpi, kuinka voit kloonata Nakittajaprojektin GitHub-repositoriosta ja asentaa tarvittavat riippuvuudet projektiin pääsemiseksi käyntiin omalla koneellasi.
 
