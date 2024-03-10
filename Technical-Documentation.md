@@ -40,6 +40,11 @@ Jos jokin näistä ei ole asennettu, asenna ne ennen jatkamista.
 
 Repositorion kloonamisen GitHub -dokumentaatio [linkki](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
 
+Clone this repository.
+
+$ git clone https://github.com/jupyter/jupyter
+$ cd jupyter
+
 ### Riippuvuuksien asentaminen
 
 Sen jälkeen, kun olet kloonannut repositorion omaan ympäristöön, navigoi juuri luotuun kansioon ja aja komento `npm i`.
