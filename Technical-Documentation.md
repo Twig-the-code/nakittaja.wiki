@@ -42,8 +42,8 @@ Repositorion kloonamisen GitHub -dokumentaatio [linkki](https://docs.github.com/
 
 Clone this repository.
 ```
-$ git clone https://github.com/jupyter/jupyter
-$ cd jupyter
+$ git clone https://github.com/...
+$ cd ...
 ```
 ### Riippuvuuksien asentaminen
 
