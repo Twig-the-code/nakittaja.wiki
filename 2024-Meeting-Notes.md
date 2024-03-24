@@ -50,3 +50,39 @@ Päätettiin kuitenkin käyttää JavaScriptiä ensimmäisen version tekoon, sil
 Aloitettiin teknisen dokumentin kasaus.
 
 Huhtikuun lähipäivä Helsingissä 20.4.
+
+## 2024-03-24
+
+Käytiin läpi projektin tehtävälistaa ja suljettiin valmiita tehtäviä.
+
+Luotiin uusia tehtäviä:
+
+- Päivitetään nakkien editointi leiskat (Laura)
+- Selvitetään, miten fronttia halutaan testata ja voidaanko commitien yhteydessä ajaa testejä (Katri)
+- Selvitetään miten ReactNative sovelluksessa olisi hyvä hallita lokaalia dataa (Noora)
+- Selvitetään mitä development workflota halutaan käyttää (Henna)
+- Selvitetään ja dokumentoidaan versionhallinnan käytänöt (Henna)
+- Selvitetään millä muutokset dataan halutaan hoitaa
+- Yksittäisen nakin tietojen näyttäminen
+- Kovakoodattu JSON data
+- Nakkilistan näyttäminen
+- Nakkien todo lista
+- Nakkien filtteröinti
+- Näytetään sovelluksen logo pienellä kun nakkilista on näkyvissä
+- Nakkien etenemispalkin esittäminen
+- Kaikki nakit tehty näkymä
+- Nakkilistaa pystyy scrollaamaan
+- Nakkien editointi näkymä
+- Nakin lisäys
+- Nakin editointi
+- Nakin poistaminen
+- Selvitetään miten koodia olisi hyvä kommentoida
+
+Komponenttien testausohje:
+https://docs.cypress.io/guides/component-testing/react/overview
+
+Trunk-based development -> yksi maini, mihin kaikki tekee muutoksia. Periaatteena, että saa olla keskeneräinen, mutta pitää toimia, eikä saa rikkoa vanhaa. "Trunk-based development is a version control management practice where developers merge small, frequent updates to a core “trunk” or main branch."
+
+Aina kun tarpeellista, niin tehdään uusi taski projektiin ja muutenkin käytetään aktiivisesti kommentointia sekä projektissa, että koodissa.
+
+Pyritään kertomaan #nakittajaprojekti Slack-ryhmässä, kun otetaan jokin task työn alle, niin vältytään konflikteilta.
