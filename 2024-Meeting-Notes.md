@@ -86,3 +86,13 @@ Trunk-based development -> yksi maini, mihin kaikki tekee muutoksia. Periaatteen
 Aina kun tarpeellista, niin tehdään uusi taski projektiin ja muutenkin käytetään aktiivisesti kommentointia sekä projektissa, että koodissa.
 
 Pyritään kertomaan #nakittajaprojekti Slack-ryhmässä, kun otetaan jokin task työn alle, niin vältytään konflikteilta.
+
+## 2024-03-31
+
+Laura selvitteli, miten saisi tehyä omaa taskia eteenpäin ja luki siihen liittyviä ohjeita.
+
+Noora mietti tietokantoja, joita voi käyttää paikallisesti ja keskusteltiin niistä.
+
+Katri oli tehnyt testaussuunnitelmaa, jossa näkyy laajempi suunnitelma. Nakittajaprojektin ensimmäisessä lokaalissa vaiheessa suunnitelmasta tarvitaan vain yksikkö- ja komponenttitestausta.
+
+<img width="1553" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/13bd442c-4691-424b-ad3b-6ca45ad234ce">
