@@ -93,6 +93,6 @@ Laura selvitteli, miten saisi tehyä omaa taskia eteenpäin ja luki siihen liitt
 
 Noora mietti tietokantoja, joita voi käyttää paikallisesti ja keskusteltiin niistä.
 
-Katri oli tehnyt testaussuunnitelmaa, jossa näkyy laajempi suunnitelma. Nakittajaprojektin ensimmäisessä lokaalissa vaiheessa suunnitelmasta tarvitaan vain yksikkö- ja komponenttitestausta. Todettiin, että Test Drive Development [TTD](https://en.wikipedia.org/wiki/Test-driven_development) ei ole meille vielä tässä vaiheessa järkevää. Linkki suunnitelmaan [Muralissa](https://app.mural.co/t/katri0200/m/katri0200/1673347948106/08140f7846c78eefcf6d7cc9e667319ea6bd0dd5?sender=uf3e3311f133cf04448f40253).
+Katri oli tehnyt testaussuunnitelmaa, jossa näkyy laajempi suunnitelma. Nakittajaprojektin ensimmäisessä lokaalissa vaiheessa suunnitelmasta tarvitaan vain yksikkö- ja komponenttitestausta. Todettiin, että Test Drive Development [TTD](https://en.wikipedia.org/wiki/Test-driven_development) ei ole välttämättä ole meille vielä tässä vaiheessa järkevää. Linkki suunnitelmaan [Muralissa](https://app.mural.co/t/katri0200/m/katri0200/1673347948106/08140f7846c78eefcf6d7cc9e667319ea6bd0dd5?sender=uf3e3311f133cf04448f40253).
 
 <img width="1553" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/13bd442c-4691-424b-ad3b-6ca45ad234ce">
