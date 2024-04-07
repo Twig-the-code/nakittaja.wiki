@@ -96,3 +96,76 @@ Noora mietti tietokantoja, joita voi käyttää paikallisesti ja keskusteltiin n
 Katri oli tehnyt testaussuunnitelmaa, jossa näkyy laajempi suunnitelma. Nakittajaprojektin ensimmäisessä lokaalissa vaiheessa suunnitelmasta tarvitaan vain yksikkö- ja komponenttitestausta. Todettiin, että Test Drive Development [TTD](https://en.wikipedia.org/wiki/Test-driven_development) ei ole välttämättä ole meille vielä tässä vaiheessa järkevää. Linkki suunnitelmaan [Muralissa](https://app.mural.co/t/katri0200/m/katri0200/1673347948106/08140f7846c78eefcf6d7cc9e667319ea6bd0dd5?sender=uf3e3311f133cf04448f40253).
 
 <img width="1553" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/13bd442c-4691-424b-ad3b-6ca45ad234ce">
+
+## 2024-04-07
+
+Tehtiin Figmalla UI-suunnitelmaan puuttuvia osia (uuden nakin lisäys).
+
+Asennettiin Android Studio Hennalle, jotta saadaan näkymä sovelluksesta koneelle.
+Vastaava työkalu MacOS:lle on XCode.
+
+Asennettiin Android studion kautta Samsung laite.
+
+Asennettiin Expo Go ja luotiin tili sitä varten.
+
+Nakittajaprojekti ei toiminut, projektissa oli konflikti Typescriptin ja Javascriptin välillä.
+
+npc create-expo-app Github/nakittaja -> Luotiin uusi puhdas asennus ja poistettiin vanhat repot ja riippuvuudet.
+
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+
+Käynnistettiin Expo
+
+$ npx expo start
+
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+
+$ npm install --save better-npm-audit -> asennettiin Better npm audit (koska ongelmia npm audit:n kanssa)
+
+Better npm audit havainnoi paremmin haavoittuvuudet.
+https://www.npmjs.com/package/better-npm-audit
+https://overreacted.io/npm-audit-broken-by-design/
+https://semver.org/
+https://github.com/expo/expo-webpack-integrations/issues/20
+
+Audtioinnin jälkeen semver versio oli haavoittuvainen ja Expo ei ole tehnyt sille päivitystä. Siksi laitettiin package.json ylikijroitus scrpiti, jossa vesrio on 7.5.4 ja se hoiti asian.
+
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+
+Asennettiin eslint näillä ohjeilla:
+
+https://fullstackopen.com/osa3/validointi_ja_es_lint#lint
+
+Kofiguroitiin käyttämään common modules.
+
+Käytettiin konfigurointiin näitä ohjeita: https://reintech.io/blog/how-to-use-react-native-with-eslint
+
+Asetuksia voi myöhemmin muuttaa: https://eslint.org/docs/latest/use/configure/
+
+npm run lint -> testaa toimiiko konfiguraatio
+
+Luotiin .eslintignore -tiedosto
+
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+
+Tutkittiin npm -komentoja
+
+https://docs.npmjs.com/cli/v8/commands/npm-update
+
+npm update ei asenna, vaan kertoo vain tilanteen
+
+npm update --save päivittää package.json versionumerot, mutta ei asenna muutoksia vielä
+
+npm i -> ajetaan aina package.json muutosten jälkeen, jotta versionumeropäivitykset myös asentuu oikeasti
+
+xxxxxxxxxxxx
+xxxxxxxxxxxx
+
+Airbnb eslint -> tutustu
+Miten export defaulting kuuluu lisätä - rect nativen suositukset - eslint.config
+
+
