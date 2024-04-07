@@ -99,73 +99,51 @@ Katri oli tehnyt testaussuunnitelmaa, jossa näkyy laajempi suunnitelma. Nakitta
 
 ## 2024-04-07
 
-Tehtiin Figmalla UI-suunnitelmaan puuttuvia osia (uuden nakin lisäys).
+Tehtiin Figmalla [UI-suunnitelmaan](https://www.figma.com/file/Gs7z0WjtxIloICOcGGitum/nakittaja-mvp?type=design&node-id=15-207&mode=design) puuttuvia osia (uuden nakin lisäys).
 
-Asennettiin Android Studio Hennalle, jotta saadaan näkymä sovelluksesta koneelle.
+Asennettiin Android Studio, jotta saadaan näkymä sovelluksesta tietokoneelle emulaattorin avulla.
 Vastaava työkalu MacOS:lle on XCode.
 
 Asennettiin Android studion kautta Samsung laite.
 
 Asennettiin Expo Go ja luotiin tili sitä varten.
 
-Nakittajaprojekti ei toiminut, projektissa oli konflikti Typescriptin ja Javascriptin välillä.
+### Nakittajan uusinta
 
-npc create-expo-app Github/nakittaja -> Luotiin uusi puhdas asennus ja poistettiin vanhat repot ja riippuvuudet.
+Nakittajaprojekti ei toiminut, projektissa oli konflikti Typescriptin ja Javascriptin välillä ja päätimme uusia nakittajan.
 
-xxxxxxxxxxxx
-xxxxxxxxxxxx
+`npc create-expo-app Github/nakittaja` -> Luotiin uusi puhdas asennus ja poistettiin vanhat repot ja riippuvuudet.
 
-Käynnistettiin Expo
+`npx expo start` -> Käynnistettiin Expo.
 
-$ npx expo start
+### npm audit
 
-xxxxxxxxxxxx
-xxxxxxxxxxxx
+`npm install --save better-npm-audit` -> asennettiin Better npm audit (koska ongelmia npm audit:n kanssa)
 
-$ npm install --save better-npm-audit -> asennettiin Better npm audit (koska ongelmia npm audit:n kanssa)
+Better npm audit havainnoi paremmin haavoittuvuudet, lisätietoa:
+* [better npm audit](https://www.npmjs.com/package/better-npm-audit)
+* [npm audit - broken by design](https://overreacted.io/npm-audit-broken-by-design/)
+* https://github.com/expo/expo-webpack-integrations/issues/20
 
-Better npm audit havainnoi paremmin haavoittuvuudet.
-https://www.npmjs.com/package/better-npm-audit
-https://overreacted.io/npm-audit-broken-by-design/
-https://semver.org/
-https://github.com/expo/expo-webpack-integrations/issues/20
+Audtioinnin jälkeen [semver](https://semver.org/) -versio oli haavoittuvainen, eikä [Expo](https://github.com/expo/expo-webpack-integrations/issues/20) (issue 20 Githubissa) ole julkaissut sille päivitystä. Siksi laitettiin package.json -tiedostoon skripti, joka ylikirjoittaa vanhan semver -version (uusi korjattu versio on 7.5.4).
 
-Audtioinnin jälkeen semver versio oli haavoittuvainen ja Expo ei ole tehnyt sille päivitystä. Siksi laitettiin package.json ylikijroitus scrpiti, jossa vesrio on 7.5.4 ja se hoiti asian.
+### Eslint
 
-xxxxxxxxxxxx
-xxxxxxxxxxxx
-
-Asennettiin eslint näillä ohjeilla:
-
-https://fullstackopen.com/osa3/validointi_ja_es_lint#lint
-
+Asennettiin eslint näillä ohjeilla: https://fullstackopen.com/osa3/validointi_ja_es_lint#lint
 Kofiguroitiin käyttämään common modules.
 
-Käytettiin konfigurointiin näitä ohjeita: https://reintech.io/blog/how-to-use-react-native-with-eslint
+Käytettiin konfigurointiin [ohjeita](https://reintech.io/blog/how-to-use-react-native-with-eslint).
 
-Asetuksia voi myöhemmin muuttaa: https://eslint.org/docs/latest/use/configure/
+Asetuksia voi myöhemmin [muuttaa](https://eslint.org/docs/latest/use/configure/).
 
-npm run lint -> testaa toimiiko konfiguraatio
+`npm run lint` -> testaa toimiiko konfiguraatio.
 
-Luotiin .eslintignore -tiedosto
+Luotiin .eslintignore -tiedosto.
 
-xxxxxxxxxxxx
-xxxxxxxxxxxx
+### Tutkittiin [bpm](https://docs.npmjs.com/cli/v8/commands/npm-update) -komentoja
 
-Tutkittiin npm -komentoja
+`npm update` ei asenna, vaan kertoo vain tilanteen.
 
-https://docs.npmjs.com/cli/v8/commands/npm-update
+`npm update --save` päivittää package.json versionumerot, mutta ei asenna muutoksia vielä.
 
-npm update ei asenna, vaan kertoo vain tilanteen
-
-npm update --save päivittää package.json versionumerot, mutta ei asenna muutoksia vielä
-
-npm i -> ajetaan aina package.json muutosten jälkeen, jotta versionumeropäivitykset myös asentuu oikeasti
-
-xxxxxxxxxxxx
-xxxxxxxxxxxx
-
-Airbnb eslint -> tutustu
-Miten export defaulting kuuluu lisätä - rect nativen suositukset - eslint.config
-
-
+`npm i` -> ajetaan aina package.json muutosten jälkeen, jotta versionumeropäivitykset myös asentuu oikeasti.
