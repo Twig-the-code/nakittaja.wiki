@@ -140,7 +140,7 @@ Asetuksia voi myöhemmin [muuttaa](https://eslint.org/docs/latest/use/configure/
 
 Luotiin .eslintignore -tiedosto.
 
-### Tutkittiin [bpm](https://docs.npmjs.com/cli/v8/commands/npm-update) -komentoja
+### Tutkittiin [npm](https://docs.npmjs.com/cli/v8/commands/npm-update) -komentoja
 
 `npm update` ei asenna, vaan kertoo vain tilanteen.
 
