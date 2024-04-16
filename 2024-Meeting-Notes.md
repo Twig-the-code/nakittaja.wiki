@@ -154,7 +154,7 @@ Luotiin .eslintignore -tiedosto.
 
 Vertasimme sekä uutta sekä vanhaa tapaa tehdä konfiguraatiot ja miksi uusi ns. [flat config](https://eslint.org/blog/2022/08/new-config-system-part-2/) on parempi.
 
-*Ominaisuuksia/eroja listattuna:*
+**Ominaisuuksia/eroja listattuna:**
 
 - vanha konfiguraatiotiedosto käytti yleensä **eslintrc.json** muotoa tai jotain muuta, kun uudessa se on aina sama standardi **eslint.config.js**. Molempia versioita vielä tuetaan, mutta oletuksena etsitään aina ensin uutta tiedostoa.
 - **eslint.config.js** voi kirjoittaa käyttäen CJS tai ESM, kun taas vanhassa **eslintrc.json** toimii vain CJS. ESM on uusi standardoitu tapa ladata ja suorittaa moduuleita.
@@ -164,7 +164,7 @@ Lue myös [tämä](https://www.raulmelo.me/en/blog/migration-eslint-to-flat-conf
 
 Tutkimme myös, että mitä erilaiset eslint -kofiguraatiot tekevät. Erilaisia suosituksia ja ohjeita on paljon ja niistä valitseminen voi olla aluksi haastavaa.
 
-Kerrataan tavoite -> tehdään toimiva sovellus, jota käytetään yhdellä laitteella.
+Kerrataan 1. vaiheen tavoite -> tehdään toimiva sovellus, jota käytetään yhdellä laitteella.
 
 Jaetaan:
 - Expon kautta
@@ -172,7 +172,9 @@ Jaetaan:
 - Android Play kauppa demo app
 
 Luotiin dataa varten tiedostot:
-screens/MainScreen.jsx
-Src/components/Nakkiitem.jsx ja NakkiList.jsx
 
-Ensi kerran livetapaamista varten kannattaa käydä läpi Full Stack open osiot [2](https://fullstackopen.com/osa2) ja [10](https://fullstackopen.com/osa10).
+- screens/MainScreen.jsx
+- src/components/Nakkiitem.jsx
+- NakkiList.jsx
+
+Ensi kerran livetapaamista varten kannattaa käydä läpi Full Stack open -kurssin osiot [2](https://fullstackopen.com/osa2) ja [10](https://fullstackopen.com/osa10).
