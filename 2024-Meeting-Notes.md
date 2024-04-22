@@ -162,7 +162,7 @@ Vertasimme sekä uutta sekä vanhaa tapaa tehdä konfiguraatiot ja miksi uusi ns
 
 Lue myös [tämä](https://www.raulmelo.me/en/blog/migration-eslint-to-flat-config) tarkempi selostus eroihin liittyen. Sekä tämä ESM ja CJS [vertailu](https://www.hoeser.dev/blog/2023-02-21-cjs-vs-esm/).
 
-Tutkimme myös, että mitä erilaiset eslint -kofiguraatiot tekevät. Erilaisia suosituksia ja ohjeita on paljon ja niistä valitseminen voi olla aluksi haastavaa.
+Tutkimme myös, että mitä erilaiset eslint -konfiguraatiot tekevät. Suosituksia ja ohjeita on paljon ja niistä valitseminen voi olla aluksi haastavaa.
 
 Kerrataan 1. vaiheen tavoite -> tehdään toimiva sovellus, jota käytetään yhdellä laitteella.
 
@@ -178,3 +178,27 @@ Luotiin dataa varten tiedostot:
 - NakkiList.jsx
 
 Ensi kerran livetapaamista varten kannattaa käydä läpi Full Stack open -kurssin osiot [2](https://fullstackopen.com/osa2) ja [10](https://fullstackopen.com/osa10).
+
+## 2024-04-20
+
+Live -tapaaminen ja yhteiskoodausta Helsingissä.
+
+Ladattiin kaikille Nakittajan päivitetyt paketit Githubista ja asennettiin kehitysympäristöjä kuntoon.
+
+Kohdattiin ongelma, jossa eslintin asetukset eivät toimineet kaikkien koneella (parse error, eslint valitti sanasta “import”, joka oli varattuna jollekin muulle tehtävälle). Tämän vuoksi päivitettiin paketti vielä kerran uusiksi.
+
+Opittiin, että jos haluaa uusia koodipohjan, niin ei kannata poistaa koko kansiota, eikä gitignore-tiedostoa ja Git -kansiota. Jos ne poistaa, niin yhteys GitHubissa olevaan repoon häviää. Kannattaa siis säilyttää alkuperäinen kansio ja siellä oleva gitignore -tiedosto ja Git -kansio!
+
+Asennettiin Expo, päivitettiin ja Pushattiin Githubiin.
+
+Asennettiin Expon ohjeiden mukaan Eslint ja Prettier (Expo Docs). Ohjeita näiden asennukseen on monia, mutta jos haluaa niiden toimivan Expolla, niin kannattaa noudattaa Expon ohjeita. Tehtiin .eslintrc.js -tiedosto, johon kopioitiin tiedot Expo Docs:sta ja päivitettiin package.json -tiedosto.
+
+Tämän jälkeen korjattiin lintin ehdottamia merkkejä toisiin.
+
+Päätettiin käyttää selvyyden vuoksi kansiorakennetta, jossa frontend ja backend -tiedostot ovat eri kansioissa. Siirrettiin tämän hetkiset tiedostot frontend -kansioon.
+
+Tehtiin komponenteille oma hakemisto frontend/src/assets/components ja sinne tiedosto NakkiList.js, johon luodaan nakkien listauksessa tarvittavat komponentit.
+
+Tehtiin näkymiä varten oma kansio frontend/src/screens ja sinne tiedosto Main.js
+
+Päätettiin ottaa mukaan MongoDB ja kokeilla saataisiinko siitä ilmaisversio twiggareiden käyttöön. Katja ja Noora jatkavat selvitystyötä tämän osalta.
