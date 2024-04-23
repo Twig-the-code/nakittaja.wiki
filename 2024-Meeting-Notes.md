@@ -202,3 +202,5 @@ Tehtiin komponenteille oma hakemisto frontend/src/assets/components ja sinne tie
 Tehtiin näkymiä varten oma kansio frontend/src/screens ja sinne tiedosto Main.js
 
 Päätettiin ottaa mukaan MongoDB ja kokeilla saataisiinko siitä ilmaisversio twiggareiden käyttöön. Katja ja Noora jatkavat selvitystyötä tämän osalta.
+
+<img width="1114" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/059590d8-7d88-46c3-81b0-c9eb9a3281b5">
