@@ -1,9 +1,9 @@
 # Welcome to the Nakittaja Wiki!
 
-1. [Mikä on Nakittaja?]()
-2. [Mitä ongelmaa Nakittaja ratkaisee?]()
-3. [Projektin tilanne]()
-4. [Käytettävät työkalut?]()
+1. [Mikä on Nakittaja?](https://github.com/Twig-the-code/nakittaja/wiki/#1-mikä-on-nakittaja)
+2. [Mitä ongelmaa Nakittaja ratkaisee?](https://github.com/Twig-the-code/nakittaja/wiki/#2-mitä-ongelmaa-nakittaja-ratkaisee)
+3. [Projektin tilanne](https://github.com/Twig-the-code/nakittaja/wiki/#3-projektin-tilanne-1032024)
+4. [Käytettävät työkalut?](https://github.com/Twig-the-code/nakittaja/wiki/#käytettävät-työkalut)
 5. [Nakittajarojektin kloonaaminen ja asentaminen]()
 
 ## 1. Mikä on Nakittaja?
