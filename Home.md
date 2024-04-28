@@ -28,7 +28,7 @@ C --> D[Toteutus]
 D --> E[Valmis!]
 ```
 
-## Käytettävät työkalut
+## 4. Käytettävät työkalut
 
 **Projektin aikana käytetään:**
 
@@ -56,4 +56,6 @@ D --> E[Valmis!]
 **Viestintä ja palaverit**
 - Slack #nakittajaprojekti
 
+## 5. Nakittajarojektin kloonaaminen ja asentaminen
 
+Projektin asentamiseen löytyy ohjeet [Teknisestä dokumantaatiosta](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation)
