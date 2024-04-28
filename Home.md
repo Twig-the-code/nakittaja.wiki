@@ -58,4 +58,4 @@ D --> E[Valmis!]
 
 ## 5. Nakittajarojektin kloonaaminen ja asentaminen
 
-Projektin asentamiseen löytyy ohjeet [Teknisestä dokumantaatiosta](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation)
+Ohjeet projektin asentamiseen löytyvät [Teknisestä dokumantaatiosta](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation)
