@@ -204,3 +204,19 @@ Tehtiin näkymiä varten oma kansio frontend/src/screens ja sinne tiedosto Main.
 Päätettiin ottaa mukaan MongoDB ja kokeilla saataisiinko siitä ilmaisversio twiggareiden käyttöön. Katja ja Noora jatkavat selvitystyötä tämän osalta.
 
 <img width="1114" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/059590d8-7d88-46c3-81b0-c9eb9a3281b5">
+
+## 2024-04-28
+
+Päätettiin ottaa tästä eteenpäin käytännöksi tehdä aina branch ja pull request muutoksien yhteydessä.
+
+Poimittiin värikoodit Figman layoutista käytettäväksi tyylitiedostossa.
+
+Lisättiin dataa eli nakkeja NakkiList.js -tiedostoon ja tehtiin listasta pidempi, jotta ruutua voi skrollata.
+
+Asennettiin Xcode -simulaattori ja siihen iPhone SE, iOS 17.2. Nyt kehityksessä on mukana sekä Android, että iOS simulaattorit tietokoneilla sekä mobiililaitteilla.
+
+Todo:
+- Päätettiin lisätä ensin yksi tyylitiedosto ja tarvittaessa jakaa tyylejä omiin tiedostoihin jos rakenne monimutkaistuu -> Katri
+
+<img width="584" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/18be16a6-2e6e-46df-9c43-9458b04faab3">
+
