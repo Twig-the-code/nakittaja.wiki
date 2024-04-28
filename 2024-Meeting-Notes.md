@@ -215,6 +215,8 @@ Lisättiin dataa eli nakkeja NakkiList.js -tiedostoon ja tehtiin listasta pidemp
 
 Asennettiin Xcode -simulaattori ja siihen iPhone SE, iOS 17.2. Nyt kehityksessä on mukana sekä Android, että iOS simulaattorit tietokoneilla sekä mobiililaitteilla.
 
+[Teknisestä dokumentaatiosta](https://github.com/Twig-the-code/nakittaja/wiki/Technical-Documentation) näkee, että miten projektiin voi osallistua.
+
 Todo:
 - Päätettiin lisätä ensin yksi tyylitiedosto ja tarvittaessa jakaa tyylejä omiin tiedostoihin jos rakenne monimutkaistuu -> Katri
 
