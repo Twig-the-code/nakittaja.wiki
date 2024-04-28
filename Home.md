@@ -2,10 +2,11 @@
 
 1. [Mikä on Nakittaja?]()
 2. [Mitä ongelmaa Nakittaja ratkaisee?]()
-3. [Käytettävät työkalut?]()
-4. [Nakittajarojektin kloonaaminen ja asentaminen]()
+3. [Projektin tilanne]()
+4. [Käytettävät työkalut?]()
+5. [Nakittajarojektin kloonaaminen ja asentaminen]()
 
-## Mikä on Nakittaja?
+## 1. Mikä on Nakittaja?
 
 Nakittaja on mobiilisovellus, jolla jaetaan kotitöitä.
 
@@ -13,11 +14,11 @@ Nakittaja on kehittäjilleen myös oppimisprojekti, jonka aikana opitaan käytt�
 
 Nakittajaa kehittää Twig The Code ry:n aktiivit, jotka ovat mukana #nakittajaprojekti:ssa.
 
-## Mitä ongelmaa Nakittaja ratkaisee?
+## 2. Mitä ongelmaa Nakittaja ratkaisee?
 
 Nakittajan avulla kotitalouden töitä on helpompi jakaa, hallinnoida, muistaa ja nähdä tekemättömät työt.
 
-## Projektin tilanne 10.3.2024
+## 3. Projektin tilanne 10.3.2024
 
 ```mermaid
 graph LR
