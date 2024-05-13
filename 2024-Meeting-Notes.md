@@ -222,3 +222,29 @@ Todo:
 
 <img width="584" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/18be16a6-2e6e-46df-9c43-9458b04faab3">
 
+## 2024-05-05
+
+Lisättiin tyylitiedosto AppStyles.js, johon siirrettiin tyylejä.
+
+Mietittiin tyyleistä:
+
+- [Flexboxin](https://reactnative.dev/docs/flexbox) toimintaa, jolla saa sijoiteltua elementtejä. Tähän oli myös hyvä harjoittelupeli [Flexbox Froggy](https://flexboxfroggy.com)
+- [Pressable](https://reactnative.dev/docs/pressable) käyttöä painettavissa napeissa. Joissakin tutoriaaleissa on käytetty [TouchableOpacity](https://reactnative.dev/docs/touchableopacity), joka on vanha, ei suositeltava tapa tehdä.
+
+Todo: Otetaan tyyleissä käyttöön teema (theme.js)
+
+Tavoite: saada sovelluksesta ennen kesää sellainen versio, jossa sovellus näyttää oikealta (tyylit ovat valmiit) ja nakkeja pystyy lisäämään (toiminnallisuus nakkien lisäykseen).
+
+## 2024-05-12
+
+Parikoodausta VSCoden LiveShare avulla.
+
+Siirsimme päätyylejä theme.js tiedostoon. Teemaa käytettäessä, päätyylit tulevat theme.js tiedostosta ja yksittäiset komponentit tyylitellään siellä, missä ne sijaitsevat. Tämän avulla ns. globaaleja tyylejä ei tarvitse tyylitellä yksittäisissä komponenteissa, vaan niitä kutsutaan nimillä (esim. taustavärit: bgPrimary ja bgSecondary).
+
+Saimme lisättyä myös tumman sinisen taustavärin koko sovellukselle App.js -tiedostoon. 
+
+<img width="415" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/491d4966-af78-484f-a543-425ff3e8a092">
+
+Todo:
+- tyylien lisäystä ja muokkausta
+- toiminnallisuuden lisääminen
