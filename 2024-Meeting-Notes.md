@@ -241,7 +241,9 @@ Parikoodausta VSCoden LiveShare avulla.
 
 Siirsimme päätyylejä theme.js tiedostoon. Teemaa käytettäessä, päätyylit tulevat theme.js tiedostosta ja yksittäiset komponentit tyylitellään siellä, missä ne sijaitsevat. Tämän avulla ns. globaaleja tyylejä ei tarvitse tyylitellä yksittäisissä komponenteissa, vaan niitä kutsutaan nimillä (esim. taustavärit: bgPrimary ja bgSecondary).
 
-Saimme lisättyä myös tumman sinisen taustavärin koko sovellukselle App.js -tiedostoon. 
+Saimme lisättyä myös tumman sinisen taustavärin koko sovellukselle App.js -tiedostoon.
+
+Käytimme spread syntaksia (...props) Text.js tiedostossa. Siitä lisää [tässä ohjeessa](https://react.dev/learn/passing-props-to-a-component).
 
 <img width="415" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/491d4966-af78-484f-a543-425ff3e8a092">
 
