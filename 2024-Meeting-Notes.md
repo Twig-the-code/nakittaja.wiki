@@ -265,9 +265,11 @@ Koodia on muutettava siten, että nakit tallentuvat oikein. Myös yksilöllinen 
 
 - Tutki tehtyä koodia ja korjaa virheitä
 - Tee Checkboxin toiminta valmiiksi
+- Kommentoi koodia
 
 *Linkkejä:*
 
 - [Reaction oma](https://reactnative.dev/docs/debugging) ohje debuggaukseen
 - Full Stack Open, osa 1 [React debugging](https://fullstackopen.com/osa1/monimutkaisempi_tila_reactin_debuggaus)
 - Full Stack Open, osa 10, [React Native debugging](https://fullstackopen.com/en/part10/introduction_to_react_native#debugging)
+- useState ja handlePress, Fullstack, [osa 1](https://fullstackopen.com/osa1/komponentin_tila_ja_tapahtumankasittely), [osa 7](https://fullstackopen.com/osa7/custom_hookit)
