@@ -256,6 +256,7 @@ Todo:
 Tutkimme koodia ja totesimme siinä olevia bugeja konsolin logien avulla.
 
 Huomasimme, että uudet nakit eivät vielä tallennu oikein:
+
 <img width="881" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/106fd811-36c5-4241-82cf-7db43e2d0e29">
 
 Koodia on muutettava siten, että nakit tallentuvat oikein. Myös yksilöllinen tunniste (id) on tässä vaiheessa vielä numero ja se muutetaan paremmin yksilöiväksi.
@@ -268,4 +269,5 @@ Koodia on muutettava siten, että nakit tallentuvat oikein. Myös yksilöllinen 
 *Linkkejä:*
 
 - [Reaction oma](https://reactnative.dev/docs/debugging) ohje debuggaukseen
-- 
+- Full Stack Open, osa 1 [React debugging](https://fullstackopen.com/osa1/monimutkaisempi_tila_reactin_debuggaus)
+- Full Stack Open, osa 10, [React Native debugging](https://fullstackopen.com/en/part10/introduction_to_react_native#debugging)
