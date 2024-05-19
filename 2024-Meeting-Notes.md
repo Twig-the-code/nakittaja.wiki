@@ -250,3 +250,22 @@ Käytimme spread syntaksia (...props) Text.js tiedostossa. Siitä lisää [täss
 Todo:
 - tyylien lisäystä ja muokkausta
 - toiminnallisuuden lisääminen
+
+## 2024-05-19
+
+Tutkimme koodia ja totesimme siinä olevia bugeja konsolin logien avulla.
+
+Huomasimme, että uudet nakit eivät vielä tallennu oikein:
+<img width="881" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/106fd811-36c5-4241-82cf-7db43e2d0e29">
+
+Koodia on muutettava siten, että nakit tallentuvat oikein. Myös yksilöllinen tunniste (id) on tässä vaiheessa vielä numero ja se muutetaan paremmin yksilöiväksi.
+
+*Todo:*
+
+- Tutki tehtyä koodia ja korjaa virheitä
+- Tee Checkboxin toiminta valmiiksi
+
+*Linkkejä:*
+
+- [Reaction oma](https://reactnative.dev/docs/debugging) ohje debuggaukseen
+- 
