@@ -257,7 +257,7 @@ Tutkimme koodia ja totesimme siinä olevia bugeja konsolin logien avulla.
 
 Huomasimme, että uudet nakit eivät vielä tallennu oikein:
 
-<img width="881" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/106fd811-36c5-4241-82cf-7db43e2d0e29">
+<img width="874" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/de122c21-055c-4c1c-b63d-b959cf04daa7">
 
 Koodia on muutettava siten, että nakit tallentuvat oikein. Myös yksilöllinen tunniste (id) on tässä vaiheessa vielä numero ja se muutetaan paremmin yksilöiväksi.
 
