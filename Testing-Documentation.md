@@ -8,7 +8,7 @@ Yksittäiset komponentit testataan yksittötestauksena, kun olemme saaneet testa
 - Chrome Developer Tools
 - console log
 - Expo DevTools
-- Hermes
+- [Hermes](https://reactnative.dev/docs/hermes)
 
 ## Testauksen työvaiheet
 
