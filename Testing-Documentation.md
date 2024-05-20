@@ -1,16 +1,16 @@
 Testit tehdään JavaScriptillä ja tallennetaan samaan repoon ohjelmiston kanssa.
 
-Yksittäiset komponentit testataan yksittötestauksena, kun olemme saaneet muutaman testattavan komponentin valmiiksi.
+Yksittäiset komponentit testataan yksittötestauksena, kun olemme saaneet testattavia komponentteja valmiiksi.
 
-Eslint valvoo, että koodi on hyvien käytäntöjen mukaista.
+**Eslint** valvoo, että koodi on hyvien käytäntöjen mukaista.
 
-Debuggaus -työkaluja käytetään ongelmien löytämiseen:
-Chrome Developer Tools
-console log
-Expo DevTools
-Hermes
+[Debuggaus](https://docs.expo.dev/debugging/tools/) -työkaluja käytetään ongelmien löytämiseen:
+- Chrome Developer Tools
+- console log
+- Expo DevTools
+- Hermes
 
-## Työvaiheet
+## Testauksen työvaiheet
 
 1. Selvitys: miten React Native mobiilisovellusta testataan
 1. Testaussuunnitelma
