@@ -270,3 +270,11 @@ Koodia on muutettava siten, että nakit tallentuvat oikein. Myös yksilöllinen 
 ### Eteneminen:
 
 <img width="1116" alt="image" src="https://github.com/Twig-the-code/nakittaja/assets/111054270/3f4e470c-2723-44c7-b15f-82b747bba0c0">
+
+## 2024-05-26
+
+Lyhyt tapaaminen tänään, paikalla vain pari tyyppiä. Tajuttiin, että parikoodauksen takia viimeisimmät muutokset ovat jääneet yhdelle koneelle ja pushaamatta esim omaan haaraan. 
+
+### TO DO:
+- Kirjoittaa ohjeet ja muistaa käyttää haaroja. 
+- Tehdä suunnitelma back-endiä varten. 
